@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A photography portfolio by Kristian Rivera." />
+    <title>Kristian Rivera — Photography</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top">KRISTIAN<br />RIVERA</a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">Menu</button>
+      <nav aria-label="Main navigation">
+        <a href="#work">Selected work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-intro">
+          <p class="eyebrow">Fotografía analógica · 2026</p>
+          <h1>Materia,<br /><em>luz</em> y memoria.</h1>
+          <a class="text-link" href="#work">Ver obra seleccionada <span>↓</span></a>
+        </div>
+        <figure class="hero-image reveal-image">
+          <img src="assets/hero-arquitectura-carolina.jpg" alt="Edificio residencial fotografiado desde abajo" />
+          <figcaption>Arquitectura Carolina · 2026</figcaption>
+        </figure>
+      </section>
+
+      <section class="statement">
+        <p>Fotografías analógicas que recorren la arquitectura, las estructuras y la vida que sucede alrededor de ellas.</p>
+      </section>
+
+      <section class="work" id="work">
+        <div class="section-heading">
+          <p class="eyebrow">01 / Obra seleccionada</p>
+          <p>Selecciona una imagen para verla completa.</p>
+        </div>
+        <div class="gallery">
+          <button class="gallery-item tall" data-title="La torre" data-meta="Arquitectura Carolina · 2026" data-full="assets/torre-carolina.jpg">
+            <img src="assets/torre-carolina.jpg" alt="Torre residencial entre árboles" />
+            <span class="image-number">01</span>
+          </button>
+          <button class="gallery-item wide" data-title="Geometría habitada" data-meta="Proyecto grupal · 2026" data-full="assets/proyecto-plantas.jpg">
+            <img src="assets/proyecto-plantas.jpg" alt="Planta junto a cables y un muro" />
+            <span class="image-number">02</span>
+          </button>
+          <button class="gallery-item square" data-title="Fachada en fuga" data-meta="Arquitectura PUCE · 2026" data-full="assets/puce-fachada.jpg">
+            <img src="assets/puce-fachada.jpg" alt="Fachada de arquitectura moderna en perspectiva" />
+            <span class="image-number">03</span>
+          </button>
+          <button class="gallery-item tall offset" data-title="Umbral" data-meta="Arquitectura Mariscal · 2026" data-full="assets/mariscal-calle.jpg">
+            <img src="assets/mariscal-calle.jpg" alt="Fachada urbana con escalones" />
+            <span class="image-number">04</span>
+          </button>
+          <button class="gallery-item wide" data-title="Campo abierto" data-meta="Vida cotidiana PUCE · 2026" data-full="assets/puce-campo.jpg">
+            <img src="assets/puce-campo.jpg" alt="Partido de fútbol en el campus" />
+            <span class="image-number">05</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <p class="eyebrow">02 / Sobre mí</p>
+        <div>
+          <h2>Trabajo con fotografía analógica para mirar los espacios de otra manera.</h2>
+          <p class="about-copy">Soy Kristian Rivera. Me interesan las tramas de la ciudad, los gestos cotidianos y la huella de la luz sobre la materia.</p>
+          <a class="text-link" href="https://krframes.myportfolio.com/" target="_blank" rel="noreferrer">Ver mi Adobe Portfolio <span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <p class="eyebrow">03 / Hablemos</p>
+        <h2>¿Tienes una historia<br />en mente?</h2>
+        <a class="contact-link" href="mailto:kristianphotoscloud@gmail.com">kristianphotoscloud@gmail.com <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 Kristian Rivera</span>
+      <div><a href="https://www.instagram.com/kristian_rivera_lopez/" target="_blank" rel="noreferrer">Instagram</a><a href="https://t.me/KristianRL" target="_blank" rel="noreferrer">Telegram</a><a href="https://krframes.myportfolio.com/" target="_blank" rel="noreferrer">Adobe Portfolio</a></div>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+    <dialog class="lightbox" aria-label="Vista ampliada de fotografía">
+      <button class="lightbox-close" aria-label="Cerrar imagen">×</button>
+      <img src="" alt="" />
+      <p></p>
+    </dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
